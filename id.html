@@ -198,7 +198,18 @@ html{scroll-behavior:smooth} body{margin:0}
 .wbar{position:fixed;right:18px;bottom:18px;z-index:99;display:flex;gap:10px;font-family:Inter,system-ui,sans-serif}
 .wbar a{font-size:14px;font-weight:600;text-decoration:none;padding:10px 16px;border-radius:999px;background:rgba(14,35,82,.92);color:#EAF0FF;border:1px solid rgba(160,190,255,.3);backdrop-filter:blur(6px)}
 .wbar a.p{background:#F6B93B;color:#1A1300;border-color:#F6B93B}
-</style></head><body><div class="wrap"><div class="deck"><section class="slide cov"><div class="body">
+.prog{position:fixed;left:0;top:0;height:4px;width:0;background:linear-gradient(90deg,#F6B93B,#5DA9FF);z-index:100}
+.rv{opacity:0;transform:translateY(46px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.cv-right .ring{animation:glow 5s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 120px rgba(93,169,255,.35),inset 0 0 80px rgba(93,169,255,.2)}50%{box-shadow:0 0 170px rgba(246,185,59,.35),inset 0 0 90px rgba(93,169,255,.3)}}
+.badge{animation:float 6s ease-in-out infinite}.b2{animation-delay:-2s}.b3{animation-delay:-4s}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -14px}}
+figure.shot img{transition:transform .6s ease}figure.shot:hover img{transform:scale(1.04)}
+.card{transition:border-color .3s,transform .3s}.card:hover{border-color:rgba(246,185,59,.55);transform:translateY(-4px)}
+.stats b.count{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.badge,.ring{animation:none}}
+</style></head><body><div class="prog"></div><div class="wrap"><div class="deck"><section class="slide cov"><div class="body">
 <div class="cover">
   <div class="cv-left">
     <div class="kicker">Portofolio · Edisi 2026</div>
@@ -441,5 +452,11 @@ html{scroll-behavior:smooth} body{margin:0}
 </div></div></section></div></div><div class="wbar"><a href="index.html">English</a><a class="p" href="files/Portofolio_Dhiva_Urizha_ID.pdf" download>Unduh PDF</a></div><script>
 function fit(){var d=document.querySelector('.deck');var s=window.innerWidth/1920;d.style.transform='scale('+s+')';document.querySelector('.wrap').style.height=(d.scrollHeight*s)+'px'}
 window.addEventListener('resize',fit);window.addEventListener('load',fit);fit();
+var sel='.sechead,.hi,.lead,.cv-left>*,.cv-right,.card,.stats>div,.step,.goal,.quote,figure.shot,.about-photo,.side .qr,.side .contact,.gallery>figure,.timeline';
+var els=document.querySelectorAll(sel);els.forEach(function(e){e.classList.add('rv');var sib=Array.prototype.indexOf.call(e.parentNode.children,e);e.style.transitionDelay=Math.min(sib,6)*0.09+'s'});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);x.target.querySelectorAll&&count(x.target)}})},{threshold:0.12});
+els.forEach(function(e){io.observe(e)});
+function count(el){el.querySelectorAll('.stats b').forEach(function(b){var t=b.textContent.trim();var m=t.match(/^([\d.,]+)(.*)$/);if(!m||t.indexOf('/')>-1)return;var raw=m[1],sep=raw.indexOf(',')>-1?',':(raw.indexOf('.')>-1?'.':''),n=parseInt(raw.replace(/[.,]/g,''));var st=null;function f(ts){if(!st)st=ts;var p=Math.min((ts-st)/1200,1),v=Math.round(n*(1-Math.pow(1-p,3)));var str=String(v);if(sep&&v>=1000)str=str.slice(0,-3)+sep+str.slice(-3);b.textContent=str+m[2];if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})}
+window.addEventListener('scroll',function(){var h=document.documentElement;document.querySelector('.prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'});
 document.querySelectorAll('a.pill').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector(a.getAttribute('href'));var s=window.innerWidth/1920;window.scrollTo({top:t.offsetTop*s,behavior:'smooth'})})});
 </script></body></html>
