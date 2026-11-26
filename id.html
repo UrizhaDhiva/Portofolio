@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Portfolio of Dhiva Urizha — Business Process &amp; Information Systems, UPN Veteran Yogyakarta"><title>Portfolio Dhiva Urizha</title><style>@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg1: #07112A; --bg2: #0E2352; --card: rgba(255,255,255,0.055); --line: rgba(160,190,255,0.18);
+  --ink: #EAF0FF; --mut: #A9B6D6; --amber: #F6B93B; --sky: #5DA9FF; --mint: #4FD1B5;
+}
+html, body { background: #07112A; }
+body { font-family: "Inter", sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.slide { width: 1920px; height: 1080px; position: relative; overflow: hidden; page-break-after: always;
+  background:
+    radial-gradient(900px 600px at 88% 8%, rgba(93,169,255,0.22), transparent 60%),
+    radial-gradient(800px 600px at 5% 100%, rgba(246,185,59,0.10), transparent 60%),
+    linear-gradient(135deg, var(--bg1), var(--bg2));
+  padding: 0 80px; display: flex; flex-direction: column; }
+.slide::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 64px 64px; }
+.nav { position: relative; display: flex; justify-content: space-between; align-items: center; height: 104px; border-bottom: 1px solid var(--line); }
+.brand { font-family: "Inter Display"; font-weight: 800; letter-spacing: 3px; font-size: 20px; }
+.brand span { color: var(--amber); margin: 0 10px; }
+.pills { display: flex; gap: 12px; }
+a.pill { text-decoration: none; }
+.pill { font-size: 17px; font-weight: 500; padding: 9px 20px; border-radius: 999px; border: 1px solid var(--line); color: var(--mut); background: rgba(255,255,255,0.03); white-space: nowrap; }
+.pill.on { background: var(--amber); color: #1A1300; border-color: var(--amber); font-weight: 700; }
+.body { position: relative; flex: 1; padding: 34px 0 0; display: flex; flex-direction: column; min-height: 0; }
+.foot { position: relative; height: 64px; display: flex; justify-content: space-between; align-items: center; font-size: 15px; color: var(--mut); border-top: 1px solid var(--line); }
+.foot span:last-child { font-family: "Inter Display"; font-weight: 800; color: var(--amber); font-size: 18px; }
+
+h2 { font-family: "Inter Display"; font-weight: 800; font-size: 50px; line-height: 1.1; letter-spacing: -0.5px; }
+h2 em, h1 em, .hi em { font-style: normal; color: var(--amber); }
+h3 { font-family: "Inter Display"; font-weight: 700; font-size: 26px; line-height: 1.2; }
+h4 { font-size: 16px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--sky); margin-bottom: 12px; }
+p, li { font-size: 20px; line-height: 1.55; color: #D5DEF4; }
+.small, .small li { font-size: 19px; line-height: 1.55; }
+ul { list-style: none; }
+li { position: relative; padding-left: 26px; margin-bottom: 10px; font-size: 19px; }
+li::before { top: 12px !important; }
+li::before { content: ""; position: absolute; left: 2px; top: 11px; width: 9px; height: 9px; border-radius: 2px; background: var(--amber); transform: rotate(45deg); }
+b { color: #fff; }
+.hl { color: var(--amber); font-weight: 600; }
+.sub { color: var(--mut); font-size: 17px; margin: 4px 0 12px; }
+.date { font-size: 15px; color: var(--mut); white-space: nowrap; }
+.date.pill.on { color: #1A1300; font-size: 15px; padding: 6px 16px; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px 28px; backdrop-filter: blur(4px); }
+.col { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+.grid { display: grid; gap: 26px; flex: 1; min-height: 0; padding-bottom: 26px; }
+.chip { display: inline-block; font-size: 15.5px; padding: 6px 14px; border-radius: 999px; margin: 0 8px 8px 0; background: rgba(93,169,255,0.14); border: 1px solid rgba(93,169,255,0.35); color: #DCEBFF; }
+.chip.ghost { background: transparent; border-style: dashed; color: var(--mut); }
+.lvl { font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--mut); margin: 10px 0 8px; }
+
+.sechead { margin-bottom: 24px; }
+.tagy { display: inline-block; font-size: 16px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--amber); margin-bottom: 10px; }
+.subhead { font-size: 20px; color: var(--mut); margin-top: 10px; display: flex; align-items: center; gap: 18px; }
+
+figure.shot { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #0B1A3D; min-height: 0; }
+figure.shot img { width: 100%; height: 100%; object-fit: contain; display: block; background: #fff; }
+figure.shot img.cover-img { object-fit: cover; }
+figcaption { position: absolute; left: 10px; bottom: 10px; font-size: 13.5px; background: rgba(7,17,42,0.85); color: #fff; padding: 5px 12px; border-radius: 999px; }
+
+/* cover */
+.cov { padding: 0 110px; }
+.cover { display: grid; grid-template-columns: 1.15fr 0.85fr; height: 100%; align-items: center; }
+.kicker { font-size: 20px; letter-spacing: 6px; text-transform: uppercase; color: var(--amber); font-weight: 700; margin-bottom: 24px; }
+.mega { font-family: "Inter Display"; font-weight: 900; font-size: 150px; line-height: 0.92; letter-spacing: -3px; color: #fff; text-shadow: 0 10px 60px rgba(93,169,255,0.35); }
+.mega .l2 { color: #A9C6FF; }
+.mega.sm { font-size: 120px; }
+.role { font-family: "Inter Display"; font-size: 34px; font-weight: 600; margin: 28px 0 18px; color: #fff; }
+.tag { font-size: 23px; max-width: 900px; color: var(--mut); line-height: 1.5; }
+.meta { display: flex; gap: 56px; margin-top: 44px; }
+.meta div { display: flex; flex-direction: column; gap: 6px; border-left: 3px solid var(--amber); padding-left: 16px; }
+.meta b { font-size: 15px; letter-spacing: 2px; text-transform: uppercase; color: var(--amber); }
+.meta span { font-size: 20px; }
+.cv-right { position: relative; display: flex; justify-content: center; align-items: center; height: 100%; }
+.ring { position: absolute; width: 600px; height: 600px; border-radius: 50%; border: 2px solid rgba(246,185,59,0.5); box-shadow: 0 0 120px rgba(93,169,255,0.35), inset 0 0 80px rgba(93,169,255,0.2); }
+.cv-photo { width: 520px; height: 520px; border-radius: 50%; object-fit: cover; position: relative; border: 8px solid rgba(255,255,255,0.08); }
+.cv-photo.small { width: 300px; height: 300px; margin-top: 30px; }
+.badge { position: absolute; font-size: 18px; font-weight: 600; padding: 12px 22px; border-radius: 999px; background: rgba(14,35,82,0.92); border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+.badge::before { content: "●"; color: var(--amber); margin-right: 10px; }
+.b1 { top: 22%; left: -2%; } .b2 { bottom: 20%; left: -8%; } .b3 { top: 58%; right: -4%; }
+.end .cv-right { flex-direction: column; }
+.qrs { display: flex; gap: 40px; }
+.qr { display: flex; flex-direction: column; align-items: center; gap: 10px; font-size: 15px; color: var(--mut); }
+.qr img { width: 170px; height: 170px; border-radius: 14px; background: #fff; padding: 8px; }
+.contact { display: flex; flex-direction: column; gap: 10px; font-size: 18px; }
+.contact.big { margin-top: 40px; gap: 16px; font-size: 24px; }
+.contact.big span { display: inline-block; width: 44px; height: 44px; line-height: 44px; text-align: center; border-radius: 12px; background: rgba(246,185,59,0.15); color: var(--amber); margin-right: 16px; font-weight: 700; font-size: 19px; }
+
+/* about */
+.about { grid-template-columns: 1.15fr 1.1fr 0.55fr; }
+.hi { font-family: "Inter Display"; font-weight: 900; font-size: 72px; letter-spacing: -1px; }
+.lead { font-size: 21px; line-height: 1.6; }
+.edu .row b { font-size: 21px; }
+.side { align-items: center; }
+.about-photo { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 24px; border: 1px solid var(--line); }
+.side .contact { font-size: 16px; align-self: stretch; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+.side .qr img { width: 150px; height: 150px; }
+
+/* internship */
+.kp { grid-template-columns: 1fr 1fr 1.05fr; }
+.flow { display: flex; flex-wrap: wrap; gap: 8px; }
+.flow span { font-size: 15px; padding: 7px 12px; border-radius: 10px; background: rgba(79,209,181,0.12); border: 1px solid rgba(79,209,181,0.4); position: relative; }
+.flow span:not(:last-child)::after { content: "›"; position: absolute; right: -9px; color: var(--mint); font-weight: 700; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.stats div { background: linear-gradient(160deg, rgba(246,185,59,0.16), rgba(246,185,59,0.04)); border: 1px solid rgba(246,185,59,0.35); border-radius: 18px; padding: 16px 20px; }
+.stats b { display: block; font-family: "Inter Display"; font-weight: 900; font-size: 50px; color: var(--amber); line-height: 1; }
+.stats span { font-size: 15.5px; color: #DCE4F7; }
+.kp .shot:not(.tall) { flex: 1; }
+.kp .shot.tall { flex: 1.35; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; flex: 1; min-height: 0; }
+
+/* showcase */
+.showcase { display: grid; grid-template-columns: 0.95fr 1.25fr; gap: 26px; flex: 1; min-height: 0; padding-bottom: 26px; }
+.wf2mc { display: grid; grid-template-columns: 1fr 40px 1fr; grid-template-rows: 1fr 0.9fr; gap: 14px; min-height: 0; }
+.wf2mc .wide { grid-column: 1 / 4; }
+.arrow { align-self: center; text-align: center; font-size: 40px; color: var(--amber); font-weight: 800; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 14px; min-height: 0; }
+
+/* work */
+.two { grid-template-columns: 1fr 1fr; }
+.card.big { padding: 30px 34px; display: flex; flex-direction: column; }
+.card.big h3 { font-size: 32px; }
+.procline { display: flex; gap: 0; margin: 10px 0 24px; }
+.procline span { flex: 1; text-align: center; font-size: 14.5px; font-weight: 600; padding: 12px 6px 12px 18px; background: rgba(93,169,255,0.16); color: #DCEBFF; clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 0 100%, 14px 50%); margin-right: -6px; }
+.procline span:first-child { clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 0 100%); padding-left: 8px; }
+.procline span:nth-child(even) { background: rgba(93,169,255,0.28); }
+.impact { margin-top: auto; padding: 18px 22px; border-radius: 16px; background: rgba(246,185,59,0.1); border-left: 4px solid var(--amber); font-size: 17.5px; line-height: 1.5; color: #E6ECFA; }
+.impact b { display: block; color: var(--amber); font-size: 14px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px; }
+
+/* thesis */
+.thesis { grid-template-columns: 0.9fr 1.3fr; }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.step { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 22px; position: relative; }
+.step:not(:last-child)::after { content: "→"; position: absolute; right: -15px; top: 30px; color: var(--amber); font-size: 22px; font-weight: 800; }
+.num { font-family: "Inter Display"; font-weight: 900; font-size: 42px; color: var(--amber); }
+.step h4 { color: #fff; letter-spacing: 0.5px; text-transform: none; font-size: 20px; margin: 6px 0 8px; }
+.step p { font-size: 16.5px; line-height: 1.5; color: var(--mut); }
+
+/* projects */
+.three { grid-template-columns: repeat(3, 1fr); }
+.card.proj { display: flex; flex-direction: column; gap: 10px; }
+.card.proj figure.shot { height: 390px; flex: none; margin-bottom: 8px; }
+.tech { font-size: 15px; color: var(--mint); font-weight: 600; }
+.crumble, .gis { grid-template-columns: 1.3fr 1fr; }
+.shot.hero img { object-fit: contain; }
+.viz { height: 390px; flex: none; margin-bottom: 8px; border-radius: 16px; border: 1px solid var(--line); background: radial-gradient(circle at 50% 50%, rgba(93,169,255,0.12), transparent 70%), #0B1A3D; position: relative; }
+.cl { position: absolute; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 15px; }
+.cl b { background: rgba(7,17,42,0.7); padding: 4px 10px; border-radius: 999px; }
+.c1 { width: 150px; height: 150px; left: 12%; top: 14%; background: radial-gradient(rgba(246,185,59,0.55), rgba(246,185,59,0.08)); }
+.c2 { width: 120px; height: 120px; right: 14%; top: 22%; background: radial-gradient(rgba(93,169,255,0.6), rgba(93,169,255,0.08)); }
+.c3 { width: 135px; height: 135px; left: 40%; bottom: 10%; background: radial-gradient(rgba(79,209,181,0.6), rgba(79,209,181,0.08)); }
+.vtitle { position: absolute; left: 14px; top: 12px; font-size: 13.5px; color: var(--mut); letter-spacing: 1px; }
+.viz.alts { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 40px 30px 20px; }
+.alt { border: 1px solid rgba(246,185,59,0.4); background: rgba(246,185,59,0.08); border-radius: 14px; padding: 16px 20px; font-size: 19px; }
+.alt::before { content: "◆"; color: var(--amber); margin-right: 12px; }
+.stats.s2 b { font-size: 60px; }
+.icon { width: 56px; height: 56px; border-radius: 16px; background: rgba(246,185,59,0.15); color: var(--amber); display: flex; align-items: center; justify-content: center; font-size: 26px; }
+.cert { border-left: 3px solid var(--amber); padding: 6px 0 6px 16px; margin-top: 8px; display: flex; flex-direction: column; gap: 4px; }
+.cert b { font-size: 20px; } .cert span { font-size: 15px; color: var(--mint); }
+
+/* next */
+.timeline { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; margin-top: 30px; position: relative; }
+.timeline::before { content: ""; position: absolute; left: 40px; right: 40px; top: 40px; height: 3px; background: linear-gradient(90deg, var(--amber), var(--sky)); }
+.goal { position: relative; }
+.dot { width: 80px; height: 80px; border-radius: 50%; background: var(--bg1); border: 3px solid var(--amber); display: flex; align-items: center; justify-content: center; font-family: "Inter Display"; font-weight: 900; font-size: 28px; color: var(--amber); margin-bottom: 26px; position: relative; }
+.goal h3 { margin-bottom: 10px; }
+.goal p { font-size: 18px; color: var(--mut); }
+.quote { margin-top: auto; margin-bottom: 40px; font-family: "Inter Display"; font-size: 30px; font-weight: 500; line-height: 1.45; color: #fff; border-left: 5px solid var(--amber); padding-left: 28px; max-width: 1500px; }
+
+.kp p, .kp li, .kp .small { font-size: 17px; line-height: 1.5; }
+.kp .card { padding: 20px 24px; }
+.kp h4 { margin-bottom: 8px; }
+.kp .stats b { font-size: 44px; }
+.step { padding: 26px; } .step h4 { font-size: 23px; } .step p { font-size: 19px; }
+.thesis .steps { margin-bottom: 4px; }
+.card.big h4 { margin-top: 4px; }
+.timeline { margin-top: 70px; }
+.goal p { font-size: 20px; }
+.goal h3 { font-size: 30px; }
+.quote { margin-top: 90px; }
+.card.big li { font-size: 19.5px; }
+
+.grid { grid-auto-rows: minmax(0, 1fr); }
+.col { min-height: 0; }
+figure.shot img { position: absolute; inset: 0; }
+.card.proj figure.shot { position: relative; }
+
+.softrow { grid-column: 1 / -1; display: flex; align-items: center; gap: 26px; }
+.softrow h4 { margin: 0; white-space: nowrap; }
+.chip.soft { font-size: 18px; padding: 8px 18px; margin-bottom: 0; background: rgba(246,185,59,0.12); border-color: rgba(246,185,59,0.4); color: #FFE9BF; }
+.grid.three:has(.softrow) { grid-template-rows: minmax(0,1fr) auto; grid-auto-rows: auto; }
+.kp .col:last-child > figure.shot { flex: 1; }
+
+html{scroll-behavior:smooth} body{margin:0}
+.deck{transform-origin:0 0;width:1920px}
+.deck .slide{box-shadow:0 0 0 1px rgba(255,255,255,.04)}
+.wbar{position:fixed;right:18px;bottom:18px;z-index:99;display:flex;gap:10px;font-family:Inter,system-ui,sans-serif}
+.wbar a{font-size:14px;font-weight:600;text-decoration:none;padding:10px 16px;border-radius:999px;background:rgba(14,35,82,.92);color:#EAF0FF;border:1px solid rgba(160,190,255,.3);backdrop-filter:blur(6px)}
+.wbar a.p{background:#F6B93B;color:#1A1300;border-color:#F6B93B}
+</style></head><body><div class="wrap"><div class="deck"><section class="slide cov"><div class="body">
+<div class="cover">
+  <div class="cv-left">
+    <div class="kicker">Portofolio · Edisi 2026</div>
+    <h1 class="mega">DHIVA<br><span class="l2">URIZHA</span></h1>
+    <div class="role">Proses Bisnis &amp; Sistem Informasi</div>
+    <p class="tag">Dari lantai produksi ke meja analisis proses — mengubah pengalaman operasional langsung menjadi proses bisnis yang lebih baik.</p>
+    <div class="meta">
+      <div><b>Mahasiswa tingkat akhir</b><span>S1 Sistem Informasi, UPN “Veteran” Yogyakarta</span></div>
+      <div><b>Domisili</b><span>Batam · Yogyakarta, Indonesia</span></div>
+    </div>
+  </div>
+  <div class="cv-right">
+    <div class="ring"></div>
+    <img class="cv-photo" src="img/photo.jpg">
+    <div class="badge b1">BPMN · Bizagi</div>
+    <div class="badge b2">ISO 31000 · COBIT 2019</div>
+    <div class="badge b3">Figma · UI/UX</div>
+  </div>
+</div></div></section><section id="about" class="slide "><div class="nav"><div class="brand">DHIVA URIZHA<span>·</span>Portofolio</div><div class="pills"><a href="#about" class="pill on">Tentang Saya</a><a href="#exp" class="pill">Pengalaman</a><a href="#proj" class="pill">Riset & Proyek</a><a href="#lead" class="pill">Kepemimpinan & Kredensial</a><a href="#next" class="pill">Babak Berikutnya</a></div></div><div class="body">
+<div class="grid about">
+  <div class="col">
+    <h2 class="hi">Halo, saya <em>Dhiva</em>.</h2>
+    <p class="lead">Mahasiswa tingkat akhir Sistem Informasi UPN “Veteran” Yogyakarta dengan pengalaman langsung di <span class="hl">lini produksi manufaktur elektronik</span> dan <span class="hl">operasional toko retail</span>. Baru menyelesaikan kerja praktik merancang dashboard web untuk instansi pemerintah, dan sedang meneliti <span class="hl">perbaikan proses bisnis lini produksi</span> menggunakan metode BPI untuk skripsi. Siap berkembang di bidang analisis proses, manajemen risiko, dan perbaikan operasional.</p>
+    <div class="card edu">
+      <h4>Pendidikan</h4>
+      <div class="row"><b>UPN “Veteran” Yogyakarta</b><span class="date">2022 – Sekarang</span></div>
+      <div class="sub">S1 Sistem Informasi · perkiraan lulus akhir 2027</div>
+      <p class="small">Skripsi: Analisis dan Perbaikan Proses Bisnis Lini Produksi pada Perusahaan Manufaktur Elektronik menggunakan Metode BPI (BPMN, Value Added Analysis, simulasi Bizagi).</p>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <h4>Kompetensi Inti</h4>
+      <ul><li>Pemetaan &amp; analisis proses bisnis (BPMN, Value Added Analysis)</li><li>Simulasi proses (Bizagi)</li><li>Kerangka risiko &amp; tata kelola TI (ISO 31000/27005/27001, COBIT 2019)</li><li>Desain UI/UX dashboard admin (Figma, Five Planes)</li><li>Analisis data &amp; pelaporan (Excel, Python)</li><li>Koordinasi QC produksi &amp; operasional toko</li></ul>
+    </div>
+    <div class="card">
+      <h4>Perangkat</h4>
+      <div class="lvl">Penggunaan rutin</div>
+      <div><span class="chip">Word</span><span class="chip">PowerPoint</span><span class="chip">Excel (incl. VBA)</span><span class="chip">Figma</span></div>
+      <div class="lvl">Familiar · dari proyek akademik</div>
+      <div><span class="chip">Bizagi</span><span class="chip">Python (pandas, scikit-learn)</span><span class="chip">QGIS</span><span class="chip">Next.js / TypeScript</span><span class="chip">Supabase</span><span class="chip">Flask</span></div>
+      <div class="lvl">Sedang dipelajari</div>
+      <div><span class="chip ghost">SAP (tingkat pengenalan)</span></div>
+    </div>
+  </div>
+  <div class="col side">
+    <img class="about-photo" src="img/photo.jpg">
+    <div class="contact">
+      <div>✉ dhivaurizha@gmail.com</div>
+      <div>☎ 0813-6507-8748</div>
+      <div>in/dhiva-urizha-2755b21b0</div>
+      <div>github.com/UrizhaDhiva</div>
+    </div>
+    <div class="qr"><img src="img/qr_li.png"><span>Pindai untuk LinkedIn</span></div>
+  </div>
+</div></div><div class="foot"><span>Dhiva Urizha · Sistem Informasi · UPN “Veteran” Yogyakarta</span><span>02</span></div></section><section id="exp" class="slide "><div class="nav"><div class="brand">DHIVA URIZHA<span>·</span>Portofolio</div><div class="pills"><a href="#about" class="pill">Tentang Saya</a><a href="#exp" class="pill on">Pengalaman</a><a href="#proj" class="pill">Riset & Proyek</a><a href="#lead" class="pill">Kepemimpinan & Kredensial</a><a href="#next" class="pill">Babak Berikutnya</a></div></div><div class="body">
+<div class="sechead"><span class="tagy">Pengalaman Kerja Praktik</span>
+  <h2>Dinas Komunikasi dan Informatika <em>Kabupaten Bantul</em></h2>
+  <div class="subhead">UI/UX Design Intern (Kerja Praktik) · Sistem Informasi Linmas Manunggal<span class="date pill on">13 Agu – 25 Sep 2026</span></div>
+</div>
+<div class="grid kp">
+  <div class="col">
+    <div class="card">
+      <h4>Permasalahan</h4>
+      <p class="small">Pengelolaan Satuan Perlindungan Masyarakat (Linmas) di Bantul masih manual: data anggota tersimpan terpisah di tiap kelurahan, laporan kejadian disampaikan lisan, dan rekap kecamatan dikumpulkan satu per satu — tanpa pembatasan kewenangan antara petugas kelurahan dan kecamatan.</p>
+    </div>
+    <div class="card">
+      <h4>Lingkup Tugas Saya</h4>
+      <p class="small">Salah satu dari tim 3 orang yang masing-masing memegang satu lapisan pengguna. Saya merancang <b>dashboard web admin</b> untuk peran Admin Kelurahan dan Admin Kecamatan: verifikasi keanggotaan, persetujuan laporan berjenjang, pemantauan piket &amp; patroli, logistik &amp; pemetaan titik rawan bencana, serta penanganan darurat.</p>
+    </div>
+    <div class="card">
+      <h4>Nilai / Dampak</h4>
+      <p class="small">Menghasilkan prototipe teruji yang dapat ditelusuri (3 alur penelusuran) beserta papan anotasi serah terima, sehingga pengembang dapat membangun pemisahan hak akses sebelum pemrograman dimulai — mengurangi risiko salah tafsir.</p>
+    </div>
+  </div>
+  <div class="col">
+    <div class="stats">
+      <div><b>27</b><span>wireframe</span></div>
+      <div><b>39</b><span>layar mockup high-fidelity</span></div>
+      <div><b>2</b><span>sidebar navigasi berbasis peran</span></div>
+      <div><b>8/8</b><span>alur utama lolos uji kotak hitam</span></div>
+    </div>
+    <div class="card">
+      <h4>Metode</h4>
+      <div class="flow"><span>Analisis fishbone</span><span>Strategy</span><span>Scope</span><span>Structure</span><span>Skeleton</span><span>Surface</span><span>Uji kotak hitam</span><span>Serah terima</span></div>
+    </div>
+    <figure class="shot"><img src="img/fishbone.jpg"><figcaption>Diagram fishbone — analisis akar masalah</figcaption></figure>
+  </div>
+  <div class="col">
+    <figure class="shot tall"><img src="img/m_beranda.jpg"><figcaption>Dashboard Admin Kelurahan (mockup)</figcaption></figure>
+    <figure class="shot"><img src="img/kp_group.jpg" class="cover-img" style="object-position:50% 55%"><figcaption>Bersama rekan magang di Diskominfo Bantul, Agu 2026</figcaption></figure>
+  </div>
+</div></div><div class="foot"><span>Dhiva Urizha · Sistem Informasi · UPN “Veteran” Yogyakarta</span><span>03</span></div></section><section class="slide "><div class="nav"><div class="brand">DHIVA URIZHA<span>·</span>Portofolio</div><div class="pills"><a href="#about" class="pill">Tentang Saya</a><a href="#exp" class="pill on">Pengalaman</a><a href="#proj" class="pill">Riset & Proyek</a><a href="#lead" class="pill">Kepemimpinan & Kredensial</a><a href="#next" class="pill">Babak Berikutnya</a></div></div><div class="body">
+<div class="sechead"><span class="tagy">Galeri Desain</span>
+  <h2>Linmas Manunggal · <em>Dashboard Web Admin</em></h2>
+  <div class="subhead">Dari wireframe low-fidelity hingga mockup high-fidelity, termasuk akses berbasis peran serta layar kondisi kosong / memuat / gagal.</div>
+</div>
+<div class="showcase">
+  <div class="wf2mc">
+    <figure class="shot"><img src="img/w_beranda.jpg"><figcaption>Wireframe</figcaption></figure>
+    <div class="arrow">→</div>
+    <figure class="shot"><img src="img/m_beranda.jpg"><figcaption>Mockup</figcaption></figure>
+    <figure class="shot wide"><img src="img/kp_uikit.jpg"><figcaption>Menyusun UI kit &amp; pola komponen di Figma</figcaption></figure>
+  </div>
+  <div class="gallery"><figure class="shot"><img src="img/m_rekap.jpg"><figcaption>Rekap &amp; statistik (Kecamatan)</figcaption></figure><figure class="shot"><img src="img/m_review.jpg"><figcaption>Peninjauan laporan dengan peta &amp; bukti</figcaption></figure><figure class="shot"><img src="img/m_darurat.jpg"><figcaption>Pusat kendali darurat</figcaption></figure><figure class="shot"><img src="img/m_persetujuan.jpg"><figcaption>Persetujuan akhir (Kecamatan)</figcaption></figure><figure class="shot"><img src="img/m_verif.jpg"><figcaption>Verifikasi anggota</figcaption></figure><figure class="shot"><img src="img/m_rawan.jpg"><figcaption>Pemetaan titik rawan bencana</figcaption></figure></div>
+</div></div><div class="foot"><span>Dhiva Urizha · Sistem Informasi · UPN “Veteran” Yogyakarta</span><span>04</span></div></section><section class="slide "><div class="nav"><div class="brand">DHIVA URIZHA<span>·</span>Portofolio</div><div class="pills"><a href="#about" class="pill">Tentang Saya</a><a href="#exp" class="pill on">Pengalaman</a><a href="#proj" class="pill">Riset & Proyek</a><a href="#lead" class="pill">Kepemimpinan & Kredensial</a><a href="#next" class="pill">Babak Berikutnya</a></div></div><div class="body">
+<div class="sechead"><span class="tagy">Pengalaman Kerja</span>
+  <h2>Operasional nyata, <em>sebelum teori</em></h2>
+</div>
+<div class="grid two">
+  <div class="card big">
+    <div class="row"><h3>PT Surya Teknologi Batam</h3><span class="date pill on">Okt 2021 – Jul 2022</span></div>
+    <div class="sub">Operator Produksi · Divisi Wire Harness · Batam</div>
+    <div class="procline"><span>Cutting</span><span>Jacket</span><span>Stripping</span><span>QC test piece</span><span>Produksi massal</span></div>
+    <h4>Tanggung Jawab Utama</h4>
+    <ul><li>Mengoperasikan mesin cutting, jacket, dan stripping sesuai Work Instruction (WI) tiap jenis produk.</li><li>Berkoordinasi dengan QC untuk pengujian test piece guna memastikan kualifikasi mesin sebelum produksi massal.</li><li>Memeriksa kesesuaian spesifikasi produk terhadap WI sebagai bagian dari kontrol kualitas sebelum dan selama produksi.</li><li>Bekerja sama dengan tim maintenance dan QC untuk meminimalkan produk cacat akibat mesin yang belum ter-adjust atau belum lolos kualifikasi.</li><li>Bekerja sama dengan tim shift untuk mencapai target produksi harian sesuai jadwal.</li></ul>
+    <div class="impact"><b>Nilai / Dampak</b>Hambatan yang saya amati di lini produksi menjadi dasar riset skripsi saya tentang perbaikan proses lini produksi.</div>
+  </div>
+  <div class="card big">
+    <div class="row"><h3>Lawson Indonesia</h3><span class="date pill on">Jul 2023 – Okt 2024</span></div>
+    <div class="sub">Assistant Chief of Store (ACOS) · PT Lancar Wiguna Sejahtera · Yogyakarta</div>
+    <div class="procline"><span>Kontrol stok</span><span>Kas &amp; POS</span><span>Jadwal crew</span><span>Laporan penjualan harian</span><span>Standar layanan</span></div>
+    <h4>Tanggung Jawab Utama</h4>
+    <ul><li>Membantu Chief of Store dalam operasional harian: pengawasan stok, keuangan kasir, dan standar layanan.</li><li>Mengoordinasikan jadwal dan kinerja crew di setiap shift.</li><li>Melakukan pengecekan dan pengendalian inventaris untuk meminimalkan selisih dan kerugian barang.</li><li>Menangani keluhan pelanggan serta menjaga standar kebersihan dan kualitas layanan toko.</li></ul>
+    <div class="impact"><b>Nilai / Dampak</b>Berkontribusi pada operasional toko yang beberapa kali melampaui target pendapatan net bulanan perusahaan.</div>
+  </div>
+</div></div><div class="foot"><span>Dhiva Urizha · Sistem Informasi · UPN “Veteran” Yogyakarta</span><span>05</span></div></section><section id="proj" class="slide "><div class="nav"><div class="brand">DHIVA URIZHA<span>·</span>Portofolio</div><div class="pills"><a href="#about" class="pill">Tentang Saya</a><a href="#exp" class="pill">Pengalaman</a><a href="#proj" class="pill on">Riset & Proyek</a><a href="#lead" class="pill">Kepemimpinan & Kredensial</a><a href="#next" class="pill">Babak Berikutnya</a></div></div><div class="body">
+<div class="sechead"><span class="tagy">Riset · Sedang Berjalan</span>
+  <h2>Skripsi: <em>Perbaikan Proses Bisnis Lini Produksi</em></h2>
+  <div class="subhead">“Analisis dan Perbaikan Proses Bisnis Lini Produksi pada Perusahaan Manufaktur Elektronik Menggunakan Metode Business Process Improvement (BPI)” — studi kasus: perusahaan manufaktur elektronik di Batam</div>
+</div>
+<div class="grid thesis">
+  <div class="col">
+    <div class="card"><h4>Latar belakang topik</h4>
+      <p class="small">Lahir langsung dari pengalaman sebagai operator produksi, saat saya mengamati sendiri hambatan dan inefisiensi pada alur produksi.</p></div>
+    <div class="card"><h4>Status saat ini</h4>
+      <ul><li>Judul penelitian disetujui pada mata kuliah Metodologi Penelitian</li><li>BAB 1–3 tersusun, dengan tinjauan state of the art dari 13 referensi</li><li>Berikutnya: pengambilan data di perusahaan studi kasus dan seminar proposal</li></ul></div>
+    <div class="card"><h4>Lokasi penelitian</h4>
+      <p class="small">Perusahaan manufaktur elektronik di kawasan industri Batam — nama perusahaan belum dicantumkan hingga akses penelitian lapangan dikonfirmasi.</p></div>
+  </div>
+  <div class="col wide">
+    <div class="steps"><div class="step"><div class="num">01</div><h4>Pemetaan as-is</h4><p>Memodelkan proses lini produksi saat ini dalam BPMN.</p></div><div class="step"><div class="num">02</div><h4>Value Added Analysis</h4><p>Mengelompokkan aktivitas menjadi value-adding, business value-adding, atau non-value-adding.</p></div><div class="step"><div class="num">03</div><h4>Rancangan perbaikan</h4><p>Menerapkan streamlining BPI (Harrington) untuk menghilangkan pemborosan dan hambatan.</p></div><div class="step"><div class="num">04</div><h4>Simulasi Bizagi</h4><p>Membandingkan kinerja as-is dan to-be melalui simulasi proses.</p></div></div>
+    <div class="card"><h4>Luaran yang diharapkan</h4>
+      <p class="small">Usulan model proses to-be, didukung hasil simulasi, yang menunjukkan bagian mana dari aktivitas non-value-adding di lini produksi yang dapat dikurangi.</p>
+      <div><span class="chip">BPI Harrington</span><span class="chip">BPMN 2.0</span><span class="chip">Value Added Analysis</span><span class="chip">Bizagi Modeler</span></div></div>
+  </div>
+</div></div><div class="foot"><span>Dhiva Urizha · Sistem Informasi · UPN “Veteran” Yogyakarta</span><span>06</span></div></section><section class="slide "><div class="nav"><div class="brand">DHIVA URIZHA<span>·</span>Portofolio</div><div class="pills"><a href="#about" class="pill">Tentang Saya</a><a href="#exp" class="pill">Pengalaman</a><a href="#proj" class="pill on">Riset & Proyek</a><a href="#lead" class="pill">Kepemimpinan & Kredensial</a><a href="#next" class="pill">Babak Berikutnya</a></div></div><div class="body">
+<div class="sechead"><span class="tagy">Proyek Terpilih</span>
+  <h2>Tata Kelola &amp; <em>Manajemen Risiko TI</em></h2>
+  <div class="subhead">Proyek akademik yang menerapkan kerangka internasional pada kasus organisasi nyata.</div>
+</div>
+<div class="grid three"><div class="card proj"><figure class="shot"><img src="img/alfagift.jpg" class="cover-img"></figure><h3>Risk Register TI — Aplikasi AlfaGift</h3><div class="tech">ISO 27005 · ISO 31000 · Excel VBA</div><p class="small">Menyusun risk register, matriks risiko, dan program mitigasi keamanan TI aplikasi AlfaGift mengacu pada ISO/IEC 27005:2022 dan ISO 31000:2018.</p></div><div class="card proj"><figure class="shot"><img src="img/kami.jpg" class="cover-img"></figure><h3>Evaluasi Indeks KAMI</h3><div class="tech">ISO 27001:2022</div><p class="small">Mengevaluasi kesiapan dan kematangan keamanan informasi organisasi pada 6 domain, divisualisasikan dalam radar chart.</p></div><div class="card proj"><figure class="shot"><img src="img/cobit.jpg" class="cover-img"></figure><h3>Perancangan Tata Kelola TI — COBIT 2019</h3><div class="tech">Goals Cascade · Design Factors</div><p class="small">Memetakan Enterprise Goals ke Alignment Goals serta menganalisis Design Factor (DF1–DF10) untuk menentukan ruang lingkup tata kelola TI perusahaan.</p></div></div></div><div class="foot"><span>Dhiva Urizha · Sistem Informasi · UPN “Veteran” Yogyakarta</span><span>07</span></div></section><section class="slide "><div class="nav"><div class="brand">DHIVA URIZHA<span>·</span>Portofolio</div><div class="pills"><a href="#about" class="pill">Tentang Saya</a><a href="#exp" class="pill">Pengalaman</a><a href="#proj" class="pill on">Riset & Proyek</a><a href="#lead" class="pill">Kepemimpinan & Kredensial</a><a href="#next" class="pill">Babak Berikutnya</a></div></div><div class="body">
+<div class="sechead"><span class="tagy">Proyek Terpilih</span>
+  <h2>Crumble Kafe &amp; Pastry · <em>E-Commerce Full-Stack</em></h2>
+  <div class="subhead">Proyek mata kuliah E-Business · sudah live</div>
+</div>
+<div class="grid crumble">
+  <figure class="shot hero"><img src="img/crumble.jpg"><figcaption>Tampilan toko — katalog produk</figcaption></figure>
+  <div class="col">
+    <div class="card"><h4>Lingkup Pekerjaan</h4>
+      <ul><li>Katalog produk, pemesanan custom, dan reservasi meja untuk usaha bakery</li><li>Dashboard admin untuk mengelola pesanan, produk, dan reservasi</li><li>Login Google OAuth dan alur pembayaran Midtrans (sandbox)</li><li>Di-deploy ke VPS sehingga dapat diakses secara online</li></ul></div>
+    <div class="card"><h4>Tech Stack</h4><div><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Supabase</span><span class="chip">Google OAuth</span><span class="chip">Midtrans</span><span class="chip">VPS</span></div>
+      <p class="small" style="margin-top:14px">Pelajaran utama: menerjemahkan proses pemesanan dan reservasi sebuah usaha menjadi sistem yang berjalan dari ujung ke ujung.</p></div>
+  </div>
+</div></div><div class="foot"><span>Dhiva Urizha · Sistem Informasi · UPN “Veteran” Yogyakarta</span><span>08</span></div></section><section class="slide "><div class="nav"><div class="brand">DHIVA URIZHA<span>·</span>Portofolio</div><div class="pills"><a href="#about" class="pill">Tentang Saya</a><a href="#exp" class="pill">Pengalaman</a><a href="#proj" class="pill on">Riset & Proyek</a><a href="#lead" class="pill">Kepemimpinan & Kredensial</a><a href="#next" class="pill">Babak Berikutnya</a></div></div><div class="body">
+<div class="sechead"><span class="tagy">Proyek Terpilih</span>
+  <h2>Data &amp; <em>Analisis Keputusan</em></h2>
+</div>
+<div class="grid three">
+  <div class="card proj"><figure class="shot"><img src="img/oil.jpg" class="cover-img"></figure>
+    <h3>Oil Economy Dashboard</h3><div class="tech">Python · Flask · Chart.js</div>
+    <p class="small">Kalkulator web keekonomian lapangan migas (studi kasus “Gunung Bakaran”): cadangan, decline rate, tarif pajak, dan analisis net cash flow.</p></div>
+  <div class="card proj"><div class="viz"><div class="cl c1"><b>Segmen 1</b></div><div class="cl c2"><b>Segmen 2</b></div><div class="cl c3"><b>Segmen 3</b></div><span class="vtitle">K-Means · k = 3</span></div>
+    <h3>Segmentasi Listing Airbnb</h3><div class="tech">Python · pandas · scikit-learn · CRISP-DM</div>
+    <p class="small">Proyek akhir Data Science: klasterisasi listing dengan K-Means mengikuti pendekatan CRISP-DM, menghasilkan 3 segmen listing.</p></div>
+  <div class="card proj"><div class="viz alts"><div class="alt"><b>SAP S/4HANA</b></div><div class="alt"><b>WMS</b></div><div class="alt"><b>IoT Smart Warehouse</b></div><span class="vtitle">3 alternatif dibandingkan</span></div>
+    <h3>Studi Kelayakan Investasi TI — PT Indofood</h3><div class="tech">ROI · Payback Period · AHP</div>
+    <p class="small">Menganalisis kelayakan tiga alternatif investasi TI (SAP S/4HANA, WMS, IoT smart warehouse) menggunakan ROI, payback period, dan AHP.</p></div>
+</div></div><div class="foot"><span>Dhiva Urizha · Sistem Informasi · UPN “Veteran” Yogyakarta</span><span>09</span></div></section><section id="lead" class="slide "><div class="nav"><div class="brand">DHIVA URIZHA<span>·</span>Portofolio</div><div class="pills"><a href="#about" class="pill">Tentang Saya</a><a href="#exp" class="pill">Pengalaman</a><a href="#proj" class="pill">Riset & Proyek</a><a href="#lead" class="pill on">Kepemimpinan & Kredensial</a><a href="#next" class="pill">Babak Berikutnya</a></div></div><div class="body">
+<div class="sechead"><span class="tagy">Kepemimpinan</span>
+  <h2>Ketua Kelompok · <em>Analisis Dampak Kebakaran Hutan (GIS)</em></h2>
+  <div class="subhead">Blue Mountains, New South Wales · “Black Summer” 2019/2020 · Mata kuliah Sistem Informasi Geografis</div>
+</div>
+<div class="grid gis">
+  <figure class="shot hero"><img src="img/gis.jpg"><figcaption>Peta tematik area terdampak</figcaption></figure>
+  <div class="col">
+    <div class="stats s2">
+      <div><b>1.883</b><span>km² area terbakar</span></div>
+      <div><b>265</b><span>rumah terdampak</span></div>
+      <div><b>759</b><span>km jalan terganggu</span></div>
+      <div><b>4</b><span>peta tematik dihasilkan</span></div>
+    </div>
+    <div class="card"><h4>Peran Saya</h4>
+      <ul><li>Memimpin proyek kelompok dari tahap analisis hingga luaran akhir</li><li>Menganalisis area terbakar, rumah terdampak, dan jalan terganggu menggunakan QGIS</li><li>Menghasilkan empat peta tematik dan laporan akhir</li></ul>
+      <div><span class="chip">QGIS</span><span class="chip">Spatial Analysis</span></div></div>
+  </div>
+</div></div><div class="foot"><span>Dhiva Urizha · Sistem Informasi · UPN “Veteran” Yogyakarta</span><span>10</span></div></section><section class="slide "><div class="nav"><div class="brand">DHIVA URIZHA<span>·</span>Portofolio</div><div class="pills"><a href="#about" class="pill">Tentang Saya</a><a href="#exp" class="pill">Pengalaman</a><a href="#proj" class="pill">Riset & Proyek</a><a href="#lead" class="pill on">Kepemimpinan & Kredensial</a><a href="#next" class="pill">Babak Berikutnya</a></div></div><div class="body">
+<div class="sechead"><span class="tagy">Organisasi &amp; Kredensial</span>
+  <h2>Di luar <em>ruang kelas</em></h2>
+</div>
+<div class="grid three">
+  <div class="card proj"><div class="icon">✦</div><div class="row"><h3>UKM Taekwondo UPN “Veteran” Yogyakarta</h3></div>
+    <div class="sub">Staf, Divisi Hubungan Masyarakat &amp; Media Komunikasi (HUMEDKOM) · Jan – Des 2023</div>
+    <ul><li>Menangani komunikasi dan publikasi internal maupun eksternal, termasuk koordinasi dengan partner eksternal.</li><li>Membuat poster, feed, serta dokumentasi foto/video; mengelola media sosial UKM.</li><li>Berkoordinasi dengan anggota dan pengurus dalam program latihan dan kompetisi.</li><li>Membangun kedisiplinan, ketahanan mental, dan kerja sama tim melalui latihan rutin Taekwondo.</li></ul></div>
+  <div class="card proj"><div class="icon">◆</div><h3>Himpunan Mahasiswa Sistem Informasi</h3>
+    <div class="sub">Anggota · Okt 2022 – Mar 2023</div>
+    <ul><li>Berpartisipasi dalam program kerja akademik dan non-akademik himpunan mahasiswa Sistem Informasi.</li><li>Berkolaborasi dengan anggota dan pengurus dalam mendukung program kerja himpunan.</li></ul></div>
+  <div class="card proj"><div class="icon">★</div><h3>Sertifikasi &amp; Pembelajaran</h3>
+    <div class="cert"><b>HERTECH: Berdaya AI</b><span>ICT Watch · November 2025</span>
+      <p class="small">Pelatihan literasi kecerdasan buatan dalam inisiatif global AI Opportunity Fund: Asia Pacific bersama AVPN, didukung Google.org dan Asian Development Bank.</p></div>
+    <div class="cert"><b>SAP Learning</b><span>Edisi mahasiswa · sedang berjalan (tingkat pengenalan)</span></div></div>
+  <div class="card softrow"><h4>Soft Skills</h4><div><span class="chip soft">Disiplin</span><span class="chip soft">Kerja Tim</span><span class="chip soft">Berpikir Analitis</span><span class="chip soft">Tanggung Jawab</span><span class="chip soft">Adaptif</span><span class="chip soft">Ketelitian</span><span class="chip soft">Manajemen Waktu</span></div></div>
+</div></div><div class="foot"><span>Dhiva Urizha · Sistem Informasi · UPN “Veteran” Yogyakarta</span><span>11</span></div></section><section id="next" class="slide "><div class="nav"><div class="brand">DHIVA URIZHA<span>·</span>Portofolio</div><div class="pills"><a href="#about" class="pill">Tentang Saya</a><a href="#exp" class="pill">Pengalaman</a><a href="#proj" class="pill">Riset & Proyek</a><a href="#lead" class="pill">Kepemimpinan & Kredensial</a><a href="#next" class="pill on">Babak Berikutnya</a></div></div><div class="body">
+<div class="sechead"><span class="tagy">Babak Berikutnya</span>
+  <h2>2027: <em>membangun langkah berikutnya</em></h2>
+  <div class="subhead">Portofolio ini adalah titik awal. Berikut target yang sedang saya kejar — belum menjadi pencapaian, melainkan komitmen.</div>
+</div>
+<div class="timeline"><div class="goal"><div class="dot">01</div><h3>Lulus kuliah</h3><p>Menyelesaikan riset skripsi di perusahaan manufaktur dan lulus pada akhir 2027.</p></div><div class="goal"><div class="dot">02</div><h3>Magang penuh waktu</h3><p>Mendapat minimal 3 bulan pengalaman industri on-site di bidang proses, risiko, atau operasional.</p></div><div class="goal"><div class="dot">03</div><h3>Keterampilan</h3><p>Memperkuat visualisasi data (Power BI) dan dasar ERP (SAP).</p></div><div class="goal"><div class="dot">04</div><h3>Sertifikasi</h3><p>Meraih sertifikasi profesional yang relevan dengan analisis data atau proses.</p></div><div class="goal"><div class="dot">05</div><h3>Bahasa</h3><p>Membangun kemampuan bahasa asing sebagai persiapan peluang internasional.</p></div></div>
+<p class="quote">“Jalan saya mungkin berbeda sejak awal, namun setiap langkah — lini produksi, lantai toko, ruang kelas — adalah bagian dari cerita yang sedang saya bangun.”</p></div><div class="foot"><span>Dhiva Urizha · Sistem Informasi · UPN “Veteran” Yogyakarta</span><span>12</span></div></section><section class="slide cov"><div class="body">
+<div class="cover end">
+  <div class="cv-left">
+    <div class="kicker">Terima kasih</div>
+    <h1 class="mega sm">Mari Bekerja<br><span class="l2">Sama!</span></h1>
+    <p class="tag">Terbuka untuk peluang magang di bidang analisis proses, manajemen risiko, operasional, dan sistem informasi.</p>
+    <div class="contact big">
+      <div><span>✉</span> dhivaurizha@gmail.com</div>
+      <div><span>☎</span> 0813-6507-8748</div>
+      <div><span>in</span> linkedin.com/in/dhiva-urizha-2755b21b0</div>
+      <div><span>⌥</span> github.com/UrizhaDhiva</div>
+      <div><span>⌂</span> urizhadhiva.github.io/Portofolio</div>
+    </div>
+  </div>
+  <div class="cv-right">
+    <div class="qrs">
+      <div class="qr"><img src="img/qr_li.png"><span>LinkedIn</span></div>
+      <div class="qr"><img src="img/qr_web.png"><span>Portofolio web</span></div>
+    </div>
+    <img class="cv-photo small" src="img/photo.jpg">
+  </div>
+</div></div></section></div></div><div class="wbar"><a href="index.html">English</a><a class="p" href="files/Portofolio_Dhiva_Urizha_ID.pdf" download>Unduh PDF</a></div><script>
+function fit(){var d=document.querySelector('.deck');var s=window.innerWidth/1920;d.style.transform='scale('+s+')';document.querySelector('.wrap').style.height=(d.scrollHeight*s)+'px'}
+window.addEventListener('resize',fit);window.addEventListener('load',fit);fit();
+document.querySelectorAll('a.pill').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector(a.getAttribute('href'));var s=window.innerWidth/1920;window.scrollTo({top:t.offsetTop*s,behavior:'smooth'})})});
+</script></body></html>
